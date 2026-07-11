@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Travel Tribe Agency - Your gateway to extraordinary journeys. Explore domestic, international, adventure, and honeymoon packages with certified guides and best price guarantee.">
+    <title>Travel Tribe Agency | Crafting Your Dream Journeys</title>
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="sky-text">Travel</span><span class="gold-text">Tribe</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#packages" class="nav-link">Packages</a></li>
+                    <li><a href="#why-choose-us" class="nav-link">Why Us</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Inquiry</a></li>
+                    <li class="nav-cta-li"><a href="#contact" class="btn btn-primary nav-cta">Inquire Now</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-container">
+                <img src="assets/images/hero-bg.png" alt="Tropical island resort" class="hero-bg-image">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle animate-fade-in">Discover The World With Us</span>
+                    <h1 class="hero-title animate-slide-up">Adventure Awaits, Let's Plan Your Next Getaway</h1>
+                    <p class="hero-description animate-slide-up-delayed">Explore handpicked tour packages, luxury honeymoon spots, thrilling trekking routes, and rich cultural landmarks. Tailor-made for you.</p>
+                    <div class="hero-actions animate-fade-in-delayed">
+                        <a href="#packages" class="btn btn-primary btn-lg">Explore Packages</a>
+                        <a href="#contact" class="btn btn-outline btn-lg">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tour Packages Section -->
+        <section class="packages-section" id="packages">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Curated Tours</span>
+                    <h2 class="section-title">Trending Tour Packages</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">All Packages</button>
+                    <button class="filter-btn" data-filter="domestic">Domestic</button>
+                    <button class="filter-btn" data-filter="international">International</button>
+                    <button class="filter-btn" data-filter="adventure">Adventure</button>
+                    <button class="filter-btn" data-filter="honeymoon">Honeymoon</button>
+                </div>
+
+                <!-- Package Grid (6 cards) -->
+                <div class="package-grid">
+                    
+                    <!-- Card 1: Domestic -->
+                    <div class="package-card" data-categories="domestic">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/pkg-domestic-1.png" alt="Grand Canyon Explorer" class="card-img">
+                            <span class="card-badge bg-sky">Domestic</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="duration"><i class="fa-regular fa-clock text-gold"></i> 5 Days / 4 Nights</span>
+                                <span class="rating"><i class="fa-solid fa-star text-gold"></i> 4.8</span>
+                            </div>
+                            <h3 class="card-title">Grand Canyon Explorer</h3>
+                            <p class="card-desc">Experience the mesmerizing views, helicopter rides, and hiking trails of the magnificent Grand Canyon.</p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">From</span>
+                                    <span class="price-val">$799</span>
+                                </div>
+                                <a href="#contact" class="btn btn-sm btn-primary book-btn" data-package="Grand Canyon Explorer">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Domestic & Adventure -->
+                    <div class="package-card" data-categories="domestic adventure">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/pkg-domestic-2.png" alt="Yellowstone Wilderness" class="card-img">
+                            <span class="card-badge bg-gold">Domestic</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="duration"><i class="fa-regular fa-clock text-gold"></i> 6 Days / 5 Nights</span>
+                                <span class="rating"><i class="fa-solid fa-star text-gold"></i> 4.9</span>
+                            </div>
+                            <h3 class="card-title">Yellowstone Wilderness</h3>
+                            <p class="card-desc">Witness natural geysers, wildlife safaris, hot springs, and spectacular waterfalls in America's first national park.</p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">From</span>
+                                    <span class="price-val">$950</span>
+                                </div>
+                                <a href="#contact" class="btn btn-sm btn-primary book-btn" data-package="Yellowstone Wilderness">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: International -->
+                    <div class="package-card" data-categories="international">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/pkg-intl-1.png" alt="Romantic Paris Getaway" class="card-img">
+                            <span class="card-badge bg-sky">International</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="duration"><i class="fa-regular fa-clock text-gold"></i> 7 Days / 6 Nights</span>
+                                <span class="rating"><i class="fa-solid fa-star text-gold"></i> 4.7</span>
+                            </div>
+                            <h3 class="card-title">Romantic Paris Getaway</h3>
+                            <p class="card-desc">Immerse yourself in art, fashion, gastronomy, and the iconic Eiffel Tower sunset cruise on the Seine River.</p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">From</span>
+                                    <span class="price-val">$1,899</span>
+                                </div>
+                                <a href="#contact" class="btn btn-sm btn-primary book-btn" data-package="Romantic Paris Getaway">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: International & Honeymoon -->
+                    <div class="package-card" data-categories="international honeymoon">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/pkg-intl-2.png" alt="Maldives Tropical Paradise" class="card-img">
+                            <span class="card-badge bg-gold">Honeymoon</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="duration"><i class="fa-regular fa-clock text-gold"></i> 8 Days / 7 Nights</span>
+                                <span class="rating"><i class="fa-solid fa-star text-gold"></i> 5.0</span>
+                            </div>
+                            <h3 class="card-title">Maldives Luxury Escape</h3>
+                            <p class="card-desc">Relax in overwater luxury villas, snorkeling in coral gardens, and sunset cruise in the Indian Ocean.</p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">From</span>
+                                    <span class="price-val">$2,499</span>
+                                </div>
+                                <a href="#contact" class="btn btn-sm btn-primary book-btn" data-package="Maldives Luxury Escape">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Adventure -->
+                    <div class="package-card" data-categories="adventure">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/pkg-adventure-1.png" alt="Swiss Alps Alpine Trek" class="card-img">
+                            <span class="card-badge bg-sky">Adventure</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="duration"><i class="fa-regular fa-clock text-gold"></i> 7 Days / 6 Nights</span>
+                                <span class="rating"><i class="fa-solid fa-star text-gold"></i> 4.9</span>
+                            </div>
+                            <h3 class="card-title">Swiss Alps Alpine Trek</h3>
+                            <p class="card-desc">Conquer stunning peaks, hike through breathtaking pine valleys, and experience alpine luxury and Swiss culture.</p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">From</span>
+                                    <span class="price-val">$1,599</span>
+                                </div>
+                                <a href="#contact" class="btn btn-sm btn-primary book-btn" data-package="Swiss Alps Alpine Trek">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Honeymoon -->
+                    <div class="package-card" data-categories="honeymoon">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/pkg-honeymoon-1.png" alt="Santorini Sunset Magic" class="card-img">
+                            <span class="card-badge bg-gold">Honeymoon</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="duration"><i class="fa-regular fa-clock text-gold"></i> 6 Days / 5 Nights</span>
+                                <span class="rating"><i class="fa-solid fa-star text-gold"></i> 4.9</span>
+                            </div>
+                            <h3 class="card-title">Santorini Sunset Magic</h3>
+                            <p class="card-desc">Spend romantic evenings overlooking the caldera, enjoying Aegean cruises, and visiting historic white-washed towns.</p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">From</span>
+                                    <span class="price-val">$2,199</span>
+                                </div>
+                                <a href="#contact" class="btn btn-sm btn-primary book-btn" data-package="Santorini Sunset Magic">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section (6 features) -->
+        <section class="why-choose-us-section" id="why-choose-us">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle animate-fade-in">Why Travel Tribe</span>
+                    <h2 class="section-title">The Travel Tribe Difference</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-tag"></i>
+                        </div>
+                        <h3 class="feature-title">Best Price Guarantee</h3>
+                        <p class="feature-desc">We offer budget-friendly custom options and match any lower price matching our luxury standards.</p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-hotel"></i>
+                        </div>
+                        <h3 class="feature-title">Premium Stays</h3>
+                        <p class="feature-desc">Every resort, villa, and boutique hotel is handpicked and inspected for luxury, comfort, and service.</p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <h3 class="feature-title">Certified Local Guides</h3>
+                        <p class="feature-desc">Our expert guides provide immersive local insight, historic background, and safety on all routes.</p>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="feature-title">Safe Travel Protocol</h3>
+                        <p class="feature-desc">Comprehensive travel insurance, secure transactions, and medical assistance contacts are provided.</p>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <h3 class="feature-title">24/7 Dedicated Support</h3>
+                        <p class="feature-desc">We are always available. Reach out via text, call, or email anytime during your travel timeline.</p>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <h3 class="feature-title">Effortless Booking</h3>
+                        <p class="feature-desc">Fast responses, flexible cancelation guidelines, and step-by-step itinerary planning assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section (4 reviews) -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Real Traveler Stories</span>
+                    <h2 class="section-title">What Our Adventurers Say</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Review 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Our honeymoon in Santorini was absolutely magical! Every detail, from the caldera-facing suite to the catamaran sunset cruise, was handled perfectly. We will definitely use Travel Tribe again!"</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-initials bg-sky text-white">SJ</div>
+                            <div class="user-info">
+                                <h4 class="user-name">Sarah Jenkins</h4>
+                                <span class="user-role">Travel Blogger</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The Swiss Alps Alpine Trek was a life-changing experience. Our guide was incredibly knowledgeable and kept us safe. The views were breathtaking, and the accommodations were top-notch."</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-initials bg-gold text-white">MH</div>
+                            <div class="user-info">
+                                <h4 class="user-name">Mark Henderson</h4>
+                                <span class="user-role">Landscape Photographer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"We booked the Maldives package and it was sheer luxury. Snorkeling with manta rays and having dinner on a private sandbank were absolute highlights. Impeccable planning!"</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-initials bg-sky text-white">ED</div>
+                            <div class="user-info">
+                                <h4 class="user-name">Emily & David</h4>
+                                <span class="user-role">Couples Traveler</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The Grand Canyon Explorer was an unforgettable trip. Extremely organized and informative guides, great food, and awesome hikes. Recommended for everyone seeking a grand adventure."</p>
+                        <div class="testimonial-user">
+                            <div class="user-avatar-initials bg-gold text-white">JM</div>
+                            <div class="user-info">
+                                <h4 class="user-name">James Miller</h4>
+                                <span class="user-role">Adventure Enthusiast</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inquiry Form Section -->
+        <section class="inquiry-section" id="contact">
+            <div class="container inquiry-container">
+                <div class="inquiry-info-box">
+                    <span class="info-subtitle">Get in Touch</span>
+                    <h2 class="info-title">Plan Your Dream Trip With Our Experts</h2>
+                    <p class="info-desc">Have a specific destination in mind or need inspiration? Fill out the inquiry form and one of our dedicated travel designers will get back to you within 24 hours to customize your itinerary.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span class="contact-label">Call Us</span>
+                                <span class="contact-value">+1 (800) 555-TRIBE</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-label">Email Us</span>
+                                <span class="contact-value">explore@traveltribe.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span class="contact-label">Headquarters</span>
+                                <span class="contact-value">123 Ocean Drive, Suite 400, Miami, FL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-wrapper">
+                    <form class="inquiry-form" id="inquiry-form">
+                        <h3 class="form-title">Start Your Journey</h3>
+                        
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="fullname">Full Name *</label>
+                                <input type="text" id="fullname" name="fullname" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="destination">Preferred Destination *</label>
+                                <select id="destination" name="destination" required>
+                                    <option value="" disabled selected>Select a destination</option>
+                                    <option value="Grand Canyon Explorer">Grand Canyon Explorer (Domestic)</option>
+                                    <option value="Yellowstone Wilderness">Yellowstone Wilderness (Domestic)</option>
+                                    <option value="Romantic Paris Getaway">Romantic Paris Getaway (International)</option>
+                                    <option value="Maldives Luxury Escape">Maldives Luxury Escape (International)</option>
+                                    <option value="Swiss Alps Alpine Trek">Swiss Alps Alpine Trek (Adventure)</option>
+                                    <option value="Santorini Sunset Magic">Santorini Sunset Magic (Honeymoon)</option>
+                                    <option value="Custom Destination">Custom Destination (Tell us in message)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="travel-date">Travel Date</label>
+                                <input type="date" id="travel-date" name="travel_date">
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <input type="number" id="guests" name="guests" min="1" max="100" value="2">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Special Requests / Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us more about your travel plans (e.g. flight preferences, hotel ratings, dietary restrictions, etc.)"></textarea>
+                        </div>
+
+                        <!-- Status Messages -->
+                        <div class="form-status status-success" id="form-success">
+                            <i class="fa-solid fa-circle-check"></i> Inquiry sent successfully! Our experts will connect with you soon.
+                        </div>
+                        <div class="form-status status-error" id="form-error">
+                            <i class="fa-solid fa-circle-xmark"></i> Oops! Something went wrong. Please try again or contact us directly.
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-block" id="submit-btn">
+                            <span class="btn-text">Submit Inquiry</span>
+                            <span class="btn-loader"><i class="fa-solid fa-spinner fa-spin"></i> Sending...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890?text=Hi%20Travel%20Tribe,%20I'd%20like%20to%20inquire%20about%20a%20tour%20package!" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col col-info">
+                <a href="#" class="footer-logo">
+                    <span class="sky-text">Travel</span><span class="gold-text">Tribe</span>
+                </a>
+                <p class="footer-bio">We specialize in designing highly personalized and immersive journeys. From romantic getaways to thrill-seeking expeditions, we construct itineraries that leave a lifetime of memories.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-col-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#packages">Tour Packages</a></li>
+                    <li><a href="#why-choose-us">Why Choose Us</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact">Contact & Inquiry</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-col-title">Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#packages">Domestic Tours</a></li>
+                    <li><a href="#packages">International Flights</a></li>
+                    <li><a href="#packages">Adventure Treks</a></li>
+                    <li><a href="#packages">Honeymoon Planning</a></li>
+                    <li><a href="#contact">Custom Travel Itineraries</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-newsletter">
+                <h4 class="footer-col-title">Newsletter</h4>
+                <p class="newsletter-text">Subscribe to our newsletter to receive secret deal updates and travel guides.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required class="newsletter-input">
+                    <button type="submit" class="newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+                <div class="newsletter-success" id="newsletter-success">
+                    Subscribed successfully!
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Travel Tribe Agency. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- EmailJS SDK Integration -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Main Script -->
+    <script src="js/main.js"></script>
+</body>
+</html>
